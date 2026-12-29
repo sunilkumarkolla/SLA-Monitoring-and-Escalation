@@ -33,12 +33,12 @@ An SLA monitoring and escalation solution that warns managers before resolution 
 
 | Item | Details |
 |---|---|
-| Project | 03: SLA Monitoring and Escalation |
+| Project | SLA Monitoring and Escalation |
 | Category | ITSM |
 | Level | Intermediate |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | SUNIL KUMAR |
+| ServiceNow release | AUSTRALIA  |
 | Repository | `servicenow-project-03-sla-monitoring` |
 
 ## Business problem
