@@ -1,0 +1,3 @@
+short_description,impact,urgency,expected_sla
+Core switch failure,1,1,P1 Resolution
+Shared drive slow,1,2,P2 Resolution

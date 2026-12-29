@@ -1,0 +1,6 @@
+flowchart LR
+  U["User or agent"] --> UI["Form, portal or catalog"]
+  UI --> L["Server logic and flows"]
+  L --> DB[("ServiceNow tables")]
+  L --> N["Notifications and logs"]
+  SEC["Roles and ACLs"] -.-> DB

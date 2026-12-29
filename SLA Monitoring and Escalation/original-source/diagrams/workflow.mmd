@@ -1,0 +1,12 @@
+flowchart TD
+  S0["SLA attaches to incident"]
+  S1["Job runs every 15 minutes"]
+  S2["75 percent reached?"]
+  S3["Already logged?"]
+  S4["Queue event"]
+  S5["Notify manager"]
+  S0 --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> S5

@@ -1,0 +1,4 @@
+erDiagram
+  contract_sla ||--o{ task_sla : "defines"
+  incident ||--o{ task_sla : "tracked by"
+  task_sla ||--o| u_sla_escalation_log : "logged in"

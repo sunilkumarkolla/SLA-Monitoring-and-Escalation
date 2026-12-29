@@ -1,0 +1,6 @@
+flowchart LR
+  I["Input"] --> V["Validate"]
+  V -->|valid| P["Process"]
+  V -->|invalid| E["Error message"]
+  P --> T[("contract_sla")]
+  T --> R["Lists, reports, notifications"]
